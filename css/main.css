@@ -1,0 +1,238 @@
+/*Google font*/
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+/*Core styles*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "DM Sans", sans-serif;
+  scroll-behavior: smooth;
+}
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+.section__title {
+  font-family: "Poppins", sans-serif;
+  font-size: 30px;
+}
+.section__description {
+  margin-top: 14px;
+  color: #666;
+  font-size: 18px;
+}
+.section__btn {
+  background-color: #69b99a;
+  color: #f7f7f7;
+  padding: 14px;
+  border: none;
+  margin-top: 12px;
+  border-radius: 2px;
+  font-size: 16px;
+}
+/*Cleint section*/
+.cleint__top {
+  margin: 32px 0;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cleint__top--title {
+  width: 480px;
+}
+.cleint__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+.cleint__content {
+  display: flex;
+  align-items: center;
+}
+.cleint__bottom--icon {
+  color: #69b99a;
+}
+.cleint__bottom--card {
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  padding: 20px 40px;
+  border-radius: 5px;
+}
+.cleint__bottom--text {
+  font-size: 18px;
+  margin: 10px;
+}
+.cleint__content--text {
+  color: #666;
+  margin-left: 10px;
+}
+/*Services section styles*/
+.services {
+  margin-top: 50px;
+  background-color: #f7f7f7;
+  padding: 60px;
+}
+.services__top {
+  text-align: center;
+  width: 523px;
+  margin: 0 auto;
+}
+.services__top--description {
+  font-size: 20px;
+  margin: 16px 0;
+}
+.services__top--title {
+  margin-top: 14px;
+  font-size: 40px;
+  line-height: 1.25;
+}
+.services__text {
+  color: #69b99a;
+}
+.services__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.services__bottom--card {
+  flex: 1;
+  text-align: center;
+  border-radius: 5px;
+  padding: 20px 40px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  border-bottom: 3px solid #69b99a;
+  margin-top: 15px;
+}
+.services__bottom--title {
+  font-size: 28px;
+}
+.services__bottom--description {
+  margin-top: 14px;
+  color: #666;
+  font-size: 18px;
+}
+/*About section styls*/
+.about {
+  padding: 50px 0;
+}
+.about__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.about__left,
+.about__right {
+  flex: 1;
+}
+.about__text {
+  font-size: 16px;
+  color: #666;
+}
+/*Hero section styls*/
+.hero {
+  background-color: #f7f7f7;
+  padding: 48px 0;
+}
+.hero__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.hero__text {
+  font-size: 16px;
+  color: #666;
+}
+.hero__btn {
+  background-color: #69b99a;
+  color: #f7f7f7;
+  padding: 14px;
+  border: none;
+  margin-top: 12px;
+  border-radius: 2px;
+  font-size: 16px;
+}
+.hero__left {
+  width: 400px;
+}
+.hero__text {
+  font-size: 18px;
+}
+/*Header section styles*/
+.header {
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #f7f7f7;
+  border-bottom: 1px solid #666;
+}
+.header__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header__link {
+  color: #0f241d;
+  text-decoration: none;
+  margin-left: 15px;
+  transition: all 0.3s linear;
+}
+.header__link:hover {
+  color: #69b99a;
+  text-decoration: underline;
+}
+/*Contact section styles*/
+.contact {
+  margin: 40px 0;
+  background-color: #f7f7f7;
+  padding: 80px;
+}
+.contact__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.contact__left {
+  width: 300px;
+  margin: 0;
+}
+.contact__icon {
+  display: flex;
+  align-items: center;
+  margin-top: 40px;
+}
+.contact__left--text {
+  font-size: 16px;
+  margin: 10px 0;
+}
+.contact__icon > i {
+  color: #69b99a;
+  margin-right: 10px;
+  font-size: 30px;
+}
+.contact__right--text {
+  font-size: 14px;
+}
+/*Footer section styls*/
+.footer {
+  background-color: #69b99a;
+  padding: 80px;
+}
+.footer__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.footer__text {
+  font-size: 20px;
+  margin-top: 15px;
+  color: #fff;
+}
+.footer__right > i {
+  color: #fff;
+  font-size: 26px;
+  margin-left: 28px;
+}
